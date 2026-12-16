@@ -1,4 +1,124 @@
 <!doctype html>
 <html lang="en-AU">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Stephen de Jager — agent infrastructure, security engineering, local AI and edge systems."><title>Stephen de Jager | Canstralian</title><link rel="stylesheet" href="style.css"></head>
-<body><header><nav aria-label="Main navigation"><a href="https://github.com/canstralian">CANSTRALIAN</a><a href="#projects">Projects</a><a href="#principles">Principles</a></nav></header><main><section class="hero"><p class="eyebrow">SYSTEMS BUILDER / OPERATOR</p><h1>Stephen de Jager</h1><p class="lead">Engineering creativity into systems that think.</p><p>Agent infrastructure. Security engineering. Local AI. Edge hardware.</p><div class="links"><a href="https://github.com/canstralian">GitHub profile</a><a href="https://stephen-de-jager.canstralian.chatgpt.site">Interactive portfolio</a></div></section><section id="projects"><h2>Selected engineering projects</h2><div class="grid"><article><h3><a href="https://github.com/canstralian/mandare">Mandare</a></h3><p>Governance-first runtime for agentic systems.</p></article><article><h3><a href="https://github.com/canstralian/BugBountyOS">BugBountyOS</a></h3><p>Modular security workflows and reproducible evidence collection.</p></article><article><h3><a href="https://github.com/canstralian/OSINT-MCP-Server">OSINT MCP Server</a></h3><p>Structured public-information workflows with guardrails.</p></article><article><h3><a href="https://github.com/canstralian/HydraESP-AI-Edition">HydraESP AI Edition</a></h3><p>Embedded hardware, radio telemetry and AI-assisted analysis.</p></article></div></section><section id="principles"><h2>Engineering principles</h2><p>Intent is not authority. Automation should be observable. Security boundaries should fail closed. Agent behaviour should be testable and replayable.</p><p class="loop">Observe → Reason → Policy → Act → Verify → Evidence → Feedback</p></section></main><footer>Build the loop. Instrument the loop. Attack the loop. Improve the loop.</footer></body></html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1018">
+  <meta name="description" content="Stephen de Jager builds AI agent workflows, developer tooling and read-only MCP security reviews in Brisbane, Australia.">
+  <title>Stephen de Jager — AI Agent Systems &amp; Security</title>
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+  <div class="wrap nav">
+    <a class="brand" href="#top"><span class="monogram" aria-hidden="true">SDJ</span> Stephen de Jager</a>
+    <nav aria-label="Main navigation">
+      <a href="#work">Work</a>
+      <a href="#audit">Audit</a>
+      <a href="#about">About</a>
+    </nav>
+    <a class="nav-contact" href="https://github.com/canstralian">GitHub</a>
+  </div>
+</header>
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="wrap hero-content">
+      <p class="kicker"><span></span> Brisbane, Australia</p>
+      <h1 id="hero-title">AI agent systems<br>built for review.</h1>
+      <p class="intro">I build AI workflows with clear tool permissions, human approval points and a record of what happened.</p>
+      <div class="actions">
+        <a class="button primary" href="#work">Explore my work</a>
+        <a class="button secondary" href="#audit">See audit scope</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="work wrap section" id="work" aria-labelledby="work-title">
+    <div class="section-heading">
+      <div><p class="kicker">Portfolio</p><h2 id="work-title">Selected work</h2></div>
+      <p>Open-source projects and prototypes that show how I design agent workflows, review changes and make decisions traceable.</p>
+    </div>
+    <div class="project-grid">
+      <article class="project">
+        <div class="project-visual policy" aria-label="Concept diagram of a proposed action passing through policy to an evidence receipt" role="img">
+          <div class="track"><i></i><i class="checkpoint"></i><i></i></div><div class="diagram-label"><span>Proposal</span><span>Policy</span><span>Receipt</span></div>
+        </div>
+        <div class="project-content">
+          <p class="type">Agent governance</p>
+          <h3>Mandare</h3>
+          <p>Explores how an agent’s proposed actions can be checked against policy, recorded and replayed.</p>
+          <a class="text-link" href="https://github.com/canstralian/mandare">View repository</a>
+        </div>
+      </article>
+      <article class="project">
+        <div class="project-visual review" aria-hidden="true"><div class="sheet"><b>Contracts</b><span></span><b>Dependencies</b><span></span><b>Architecture</b><span></span></div></div>
+        <div class="project-content">
+          <p class="type">Reusable agent skill</p>
+          <h3>RIF Runtime Architecture Review</h3>
+          <p>Reviews proposed changes against architecture, contracts and dependency rules.</p>
+          <a class="text-link" href="https://marketplace.agentscli.com/items/canstralian-rif-runtime-architecture-review">View skill listing</a>
+        </div>
+      </article>
+      <article class="project">
+        <div class="project-visual local" aria-hidden="true"><div class="signal"></div><span>Local model prototypes</span></div>
+        <div class="project-content">
+          <p class="type">Model prototyping</p>
+          <h3>S-Dreamer</h3>
+          <p>A Hugging Face collection of local model, coding-assistant and policy-aware AI prototypes.</p>
+          <a class="text-link" href="https://huggingface.co/S-Dreamer/spaces">Explore Spaces</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="audit" id="audit" aria-labelledby="audit-title">
+    <div class="wrap section">
+      <div class="section-heading">
+        <div><p class="kicker">Fixed-scope service</p><h2 id="audit-title">Read-only Agent &amp; MCP Security Audit</h2></div>
+        <p>For teams preparing an agent or MCP integration for release or client handover. I inspect code, configuration and CI workflows, then show your team what to fix first and where to verify each finding.</p>
+      </div>
+      <ul class="scope-list">
+        <li>Agent execution boundaries</li>
+        <li>MCP tool permissions and schemas</li>
+        <li>CI/CD permissions and secret handling</li>
+        <li>Approval rules and audit logging</li>
+      </ul>
+      <div class="tiers">
+        <article class="tier">
+          <h3>Pilot audit</h3>
+          <div class="price">A$1,250</div>
+          <p class="timeline">3–4 business days</p>
+          <p>One repository, up to one MCP server and three CI workflows. Includes a prioritised readiness report with file, commit and line references.</p>
+          <p class="terms">Introductory rate requires permission for an anonymised case study or brief testimonial.</p>
+        </article>
+        <article class="tier standard">
+          <h3>Standard production audit</h3>
+          <div class="price">A$2,400</div>
+          <p class="timeline">4–5 business days</p>
+          <p>Up to two repositories, multiple MCP servers and CI workflows. Includes the readiness report, a threat model, a minimal-change fix plan and a 30-minute debrief.</p>
+        </article>
+      </div>
+      <p class="audit-note">Fees exclude GST. Turnaround starts once scope and read-only access are agreed. Larger scopes are quoted on request. CI gate implementation is available as a separate engagement with explicit approval.</p>
+    </div>
+  </section>
+
+  <section class="about wrap section" id="about" aria-labelledby="about-title">
+    <div><p class="kicker">About me</p><h2 id="about-title">Engineering and technical writing</h2><div class="tags" aria-label="Technical skills"><span>Python</span><span>TypeScript</span><span>Local AI</span><span>Technical writing</span></div></div>
+    <div class="about-copy">
+      <p>I’m a Brisbane-based developer interested in how agents use tools, read project data and propose changes to code. My work includes workflow automation, developer tooling and documentation that makes decisions and trade-offs easy to follow.</p>
+      <p>Before focusing on agent systems, I worked in copywriting and content strategy and published more than 80 bylined pieces for WeekendNotes. I’m interested in engineering roles and focused projects involving agent tooling, developer workflows and technical documentation.</p>
+      <a class="text-link" href="https://www.weekendnotes.com/profile/122019/">Read my writing</a>
+    </div>
+  </section>
+</main>
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <a class="brand" href="#top"><span class="monogram" aria-hidden="true">SDJ</span> Stephen de Jager</a>
+    <p>Brisbane, Australia</p>
+    <a class="text-link" href="https://github.com/canstralian">View my GitHub profile</a>
+  </div>
+</footer>
+</body>
+</html>
